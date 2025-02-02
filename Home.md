@@ -3,7 +3,7 @@ Running is one of the most effective ways to improve cardiovascular health, buil
 
 1. Set Clear Goals
 
-Before starting a running practice, define your goals. Are you training for a marathon, aiming to improve your sprinting speed, or simply running to stay fit? Setting specific, measurable, and achievable goals will keep you motivated and focused.
+Before starting a [running practice](https://nazrunningacademy.com/), define your goals. Are you training for a marathon, aiming to improve your sprinting speed, or simply running to stay fit? Setting specific, measurable, and achievable goals will keep you motivated and focused.
 
 2. Warm-Up and Cool-Down
 
